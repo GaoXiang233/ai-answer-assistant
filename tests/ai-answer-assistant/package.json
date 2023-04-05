@@ -1,0 +1,11 @@
+{
+  "name": "ai-answer-assistant",
+  "version": "1.1.0",
+  "description": "一个帮助用户快速获取AI回答的Chrome浏览器扩展",
+  "scripts": {
+    "build": "echo \"Add build script here\"",
+    "test": "echo \"Add test script here\""
+  },
+  "dependencies": {},
+  "devDependencies": {}
+} 
